@@ -1,6 +1,6 @@
 <div align="center">
 
-# 👋 Hola, somos Código Dan
+# 👋 Hola, soy Código Dan
 
 **Apps, herramientas con IA y videojuegos, hechos en Colombia 🇨🇴**
 
